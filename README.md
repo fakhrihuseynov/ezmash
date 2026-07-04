@@ -1,1 +1,1 @@
-# ezmash
+# ezmash 2026
